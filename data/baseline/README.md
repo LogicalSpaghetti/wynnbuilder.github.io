@@ -4,18 +4,18 @@ This directory contains the **source-of-truth** data files that are edited by ha
 
 ## Directory layout
 
-| Path | Purpose |
-|------|---------|
+| Path | Purpose                                                                                           |
+|------|---------------------------------------------------------------------------------------------------|
 | `data/baseline/*.json` | Hand-edited source-of-truth data (atree, major IDs, aspects, recipes, map locations, territories) |
-| `data/baseline/maps/` | Persistent ID/name mappings that must stay stable across runs (tracked) |
-| `data/baseline/compressed/` | Compressed copies of source data |
-| `data/temp/` | Generated intermediate outputs from `py_script/` (gitignored) |
-| `data/<ver>/` | Final per-version data consumed by the app |
+| `data/baseline/maps/` | Persistent ID/name mappings that must stay stable across runs (tracked)                           |
+| `data/baseline/compressed/` | Compressed copies of source data                                                                  |
+| `data/temp/` | Generated intermediate outputs from `src/py_script/` (gitignored)                                 |
+| `data/<ver>/` | Final per-version data consumed by the app                                                        |
 
 ## Updating ability trees / major IDs
 
 1. Edit `atree_constants.json` and/or `major_ids_clean.json` in this directory.
-2. From `py_script/`, run `python3 atree-generateID.py` — writes minified output to `data/temp/`.
+2. From `src/py_script/`, run `python3 atree-generateID.py` — writes minified output to `data/temp/`.
 3. Copy the output files from `data/temp/` into the target `data/<ver>/` directory (see full suite below).
 
 ## Generating the full data suite for a new version
@@ -33,7 +33,7 @@ mkdir -p data/$VER
 #    Reads: data/baseline/maps/{id,ing,tome}_map.json (updated in place),
 #           data/baseline/{clean,ingreds_clean,tomes,major_ids_clean}.json
 #    Writes: data/temp/{item_out,ing_out,tome_out,major_ids_clean,dump}.json
-cd py_script
+cd src/py_script
 python3 v3_process_items.py
 
 # 3. (Optional) Update recipes — writes data/temp/recipes_clean.json
@@ -91,7 +91,7 @@ For smaller updates that only touch atree, aspects, major IDs, or items:
 
 ```bash
 VER=X.X.X.X
-cd py_script
+cd src/py_script
 
 python atree-generateID.py && cp ../data/temp/atree_constants_min.json ../data/$VER/atree.json && cp ../data/temp/aspects_min.json ../data/$VER/aspects.json && cp ../data/temp/major_ids_min.json ../data/$VER/majid.json && python compress_json.py ../data/baseline/clean.json ../data/$VER/items.json && python compress_json.py ../data/baseline/clean.json ../data/baseline/compressed/compress.json
 ```
