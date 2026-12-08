@@ -10,31 +10,19 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Nunito&display=swap" rel="stylesheet">
-        <link href="/thirdparty/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+        <link href="/src/thirdparty/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
     
-        <link rel="stylesheet" href="/thirdparty/autoComplete.min.css">
+        <link rel="stylesheet" href="/src/thirdparty/autoComplete.min.css">
     
         
-        <link rel="stylesheet" href="../css/sq2bs.css">
-        <link rel="stylesheet" href="../css/sidebar.css">
-        <link rel="stylesheet" href="../css/wynnstyles.css">
+        <link rel="stylesheet" href="../src/css/sq2bs.css">
+        <link rel="stylesheet" href="../src/css/sidebar.css">
+        <link rel="stylesheet" href="../src/css/wynnstyles.css">
 
         <meta charset="UTF-8" />
     </head>
     <body id = "body" class = "text-light d-flex justify-content-center">
-        <div id="main-sidebar" class="sidebar dark-7 dark-shadow">
-            <a href = "../builder/"><img src="../media/icons/new/builder.png" alt = "WynnBuilder" title = "WynnBuilder"><b>WynnBuilder</b></a>
-            <a href = "../crafter/"><img src = "../media/icons/new/crafter.png" alt = "WynnCrafter" title = "WynnCrafter"><b>WynnCrafter</b></a>
-            <a href = "../items/"><img src = "../media/icons/new/searcher.png" alt = "WynnAtlas" title = "WynnAtlas"><b>WynnAtlas</b></a>
-            <a href = "../custom/"><img src = "../media/icons/new/custom.png" alt = "WynnCustom" title = "WynnCustom"><b>WynnCustom</b></a>
-            <a href = "../map/"><img src = "../media/icons/new/compass.png" alt = "WynnGPS" title = "WynnGPS"><b>WynnGPS</b></a>
-            <a href = "../wynnfo/"><img src = "../media/icons/new/book.png" alt = "Wynnfo" title = "Wynnfo"><b>Wynnfo</b></a>
-            <a onclick = "toggleIcons()"><img src = "../media/icons/new/reload.png" alt = "" title = "Swap items on page"><b>Swap Icon Style</b></a>
-            <hr/>
-            <a href = "https://nori.fish/wynn/build/" target = "_blank"><img src = "../media/icons/new/nori_build.png" alt = "Build Search" title = "Build Search by Nori-Wynn"><b>Build Search</b></a>
-            <a href = "https://nori.fish/wynn/recipe/" target = "_blank"><img src = "../media/icons/new/nori_recipe.png" alt = "Recipe Search" title = "Recipe Search by Nori-Wynn"><b>Recipe Search</b></a>
-            <a href = "https://discord.gg/CGavnAnerv" target = "_blank"><img src = "../media/icons/discord.png" alt = "WB Discord" title = "WB Discord"><b>WB Discord</b></a>
-        </div>
+        <div id="main-sidebar" class="sidebar dark-7 dark-shadow"></div>
         <div id="mobile-navbar" class="navbar dark-5 dark-shadow fixed-top d-lg-none pb-0">
             <div class="container-fluid scaled-font justify-content-center" style="height: 5vh;">
                 <div class="navbar-brand mx-auto scaled-font" style="height: 100%;">
@@ -616,22 +604,23 @@
                 </footer>
             </div>
         </div>
-        <script type-"text/javascript" src="../js/redirect_fork.js"></script>
-        <script src="/thirdparty/autoComplete.min.js"></script>
-        <script type="text/javascript" src="/js/utils.js"></script>
-        <script type="text/javascript" src="/js/build_utils.js"></script>
-        <script type="text/javascript" src="/js/icons.js"></script>
-        <script type="text/javascript" src="/js/powders.js"></script>
-        <script type="text/javascript" src="/js/skillpoints.js"></script>
-        <script type="text/javascript" src="/js/damage_calc.js"></script>
-        <script type="text/javascript" src="/js/loader.js"></script>
-        <script type="text/javascript" src="/js/load_item.js"></script>
-        <script type="text/javascript" src="/js/load_ing.js"></script>
-        <script type="text/javascript" src="/js/crafter.js"></script>
-        <script type="text/javascript" src="/js/craft.js"></script>
-        <script type="text/javascript" src="/js/display_constants.js"></script>
-        <script type="text/javascript" src="/js/display.js"></script>
-        <script type="text/javascript" src="/js/custom.js"></script>
-        <script type="text/javascript" src="/js/customizer.js"></script>
+        <script type-"text/javascript" src="../src/js/redirect_fork.js"></script>
+        <script src="/src/thirdparty/autoComplete.min.js"></script>
+        <script type="text/javascript" src="/src/js/utils.js"></script>
+        <script type="text/javascript" src="/src/js/build_utils.js"></script>
+        <script type="text/javascript" src="/src/js/icons.js"></script>
+        <script type="text/javascript" src="/src/js/powders.js"></script>
+        <script type="text/javascript" src="/src/js/skillpoints.js"></script>
+        <script type="text/javascript" src="/src/js/damage_calc.js"></script>
+        <script type="text/javascript" src="/src/js/loader.js"></script>
+        <script type="text/javascript" src="/src/js/load_item.js"></script>
+        <script type="text/javascript" src="/src/js/load_ing.js"></script>
+        <script type="text/javascript" src="/src/js/crafter.js"></script>
+        <script type="text/javascript" src="/src/js/craft.js"></script>
+        <script type="text/javascript" src="/src/js/display_constants.js"></script>
+        <script type="text/javascript" src="/src/js/display.js"></script>
+        <script type="text/javascript" src="/src/js/custom.js"></script>
+        <script type="text/javascript" src="/src/js/customizer.js"></script>
+        <script src="../bundle.js" defer></script>
     </body>
 </html>

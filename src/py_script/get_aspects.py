@@ -106,7 +106,7 @@ def stylize_description(strings):
 
 
 if __name__ == "__main__":
-    with open("../data/baseline/maps/aspect_map.json", "r") as aspect_ids_file:
+    with open("../../data/baseline/maps/aspect_map.json", "r") as aspect_ids_file:
         aspect_ids = json.load(aspect_ids_file)
 
     classes = [
@@ -131,7 +131,7 @@ if __name__ == "__main__":
         ]
     }
 
-    with open("../data/baseline/aspects.json", "r") as aspects_data_file:
+    with open("../../data/baseline/aspects.json", "r") as aspects_data_file:
         old_aspect_data = json.load(aspects_data_file)
     
     try:
@@ -234,5 +234,5 @@ if __name__ == "__main__":
     with open("../data/temp/aspects.json", "w") as output_file:
         json.dump(all_output, output_file, indent=2)
 
-    with open("../data/baseline/maps/aspect_map.json", "w") as aspect_ids_file:
+    with open("../../data/baseline/maps/aspect_map.json", "w") as aspect_ids_file:
         json.dump(aspect_ids, aspect_ids_file, indent=2)

@@ -23,7 +23,7 @@ with open(infile, "r") as in_file:
     recipe_data = json.loads(in_file.read())
 recipes = recipe_data["recipes"]
 
-recipe_map_path = "../data/baseline/maps/recipe_map.json"
+recipe_map_path = "../../data/baseline/maps/recipe_map.json"
 if os.path.exists(recipe_map_path):
     with open(recipe_map_path,"r") as recipe_mapfile:
         recipe_map = json.load(recipe_mapfile)

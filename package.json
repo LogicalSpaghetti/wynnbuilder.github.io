@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "dev": "esbuild ./src/ts/main.ts --bundle --outfile=./bundle.js --servedir=. --watch",
+    "build": "tsc && esbuild ./src/ts/main.ts --bundle --outfile=./bundle.js --minify --target=es2022",
+    "update": "echo \"TODO: call a script to generate a new version based on /data/baseline\""
+  }
+}
